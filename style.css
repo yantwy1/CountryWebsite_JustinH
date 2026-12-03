@@ -1,0 +1,7 @@
+.container {
+    background-color: Yellow;
+    display: flex;
+}
+.column {
+    flex-direction: column;
+}
