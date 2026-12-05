@@ -1,7 +1,72 @@
-.container {
-    background-color: Yellow;
+html {
+    font-family: Comic sans-serif;
+    height: 100%;
+}
+
+img{
     display: flex;
+}
+
+nav a{
+    text-align: left;
+    flex: 1;
+    padding: 10px;
+    transition: 0.5s;
+}
+nav a:hover{
+    background-color: darkblue;
+    color: white;
+    transition: 0.5s;
+}
+
+a{
+    color:white;
+    text-decoration: none;
+}
+.center{
+    align-items: center;
+    justify-content: center;
+}
+
+#banner{
+    display: flex;
+    background-color: yellow;
+    padding: 50px;
+    color:darkblue;
+}
+
+.container {
+    display: flex;
+    flex: 1;
 }
 .column {
     flex-direction: column;
+}
+#footer{
+    display: flex;
+    background-color: red;
+    align-items:center;
+    justify-content: center;
+    padding:20px;
+}
+
+#p{
+    color: white;
+    font-size: larger;
+    padding: 20px;
+}
+#heading{
+    font-weight: bold;
+}
+
+#left{
+    flex:0.3;
+}
+
+#body{
+    padding:100px;text-align: center;
+}
+
+#blue{
+    background-color: blue;
 }
