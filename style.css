@@ -8,7 +8,7 @@ img{
 }
 
 nav a{
-    text-align: left;
+    text-align: center;
     flex: 1;
     padding: 10px;
     transition: 0.5s;
@@ -29,10 +29,10 @@ a{
 }
 
 #banner{
-    display: flex;
     background-color: yellow;
     padding: 50px;
     color:darkblue;
+    text-align: center;
 }
 
 .container {
@@ -43,7 +43,7 @@ a{
     flex-direction: column;
 }
 #footer{
-    display: flex;
+    display:flex;
     background-color: red;
     align-items:center;
     justify-content: center;
@@ -64,7 +64,8 @@ a{
 }
 
 #body{
-    padding:100px;text-align: center;
+    padding:100px;
+    text-align: center;
 }
 
 #blue{
