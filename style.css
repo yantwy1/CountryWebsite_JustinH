@@ -3,26 +3,37 @@ html {
     height: 100%;
 }
 
-img{
-    display: flex;
-}
-
 nav a{
+    background-color: yellow;
     text-align: center;
     flex: 1;
     padding: 10px;
     transition: 0.5s;
+    font-size: 150%;
 }
 nav a:hover{
-    background-color: darkblue;
-    color: white;
+    background-color:blue;
+    color: yellow;
     transition: 0.5s;
 }
 
 a{
-    color:white;
+    color:darkblue;
     text-decoration: none;
 }
+img{
+    padding: 20px;
+}
+
+img:hover{
+    filter:brightness(1.25);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
 .center{
     align-items: center;
     justify-content: center;
@@ -30,7 +41,7 @@ a{
 
 #banner{
     background-color: yellow;
-    padding: 50px;
+    padding:50px ;
     color:darkblue;
     text-align: center;
 }
@@ -39,9 +50,7 @@ a{
     display: flex;
     flex: 1;
 }
-.column {
-    flex-direction: column;
-}
+
 #footer{
     display:flex;
     background-color: red;
@@ -51,23 +60,56 @@ a{
 }
 
 #p{
-    color: white;
+    color: darkblue;
     font-size: larger;
     padding: 20px;
 }
+
 #heading{
     font-weight: bold;
+    font-size: 400%;
 }
 
 #left{
     flex:0.3;
 }
 
-#body{
-    padding:100px;
-    text-align: center;
-}
-
 #blue{
     background-color: blue;
+}
+
+#p1{
+    color:white;
+    font-size: larger;
+    padding: 20px;
+}
+
+#direction{
+    flex-direction: row;
+}
+
+#white{
+    color:white;
+    font-size: larger;
+    padding: 20px;
+}
+
+#row{
+    flex-direction: row;
+    gap: 30px;
+}
+
+.column{
+    flex-direction: column;
+    flex: 1;
+}
+#p2{
+    color:white;
+    font-size: 50px;
+    padding: 20px;
+}
+#p3{
+    color:white;
+    padding: 20px;
+    font-size: xxx-large;
 }
